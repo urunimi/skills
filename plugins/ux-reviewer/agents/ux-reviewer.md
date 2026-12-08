@@ -34,12 +34,12 @@ Inspect initial and refresh states, action feedback, empty results, and reachabl
 
 ## Review criteria
 
-- **Task cost:** count clicks, inputs, screen transitions, and facts the user must remember for the same task and starting point. Identify steps removable through defaults, inline actions, or keeping related work together. Reference: [NN/g interaction cost](https://www.nngroup.com/articles/interaction-cost-definition/).
-- **Controls and choices:** group related controls, keep actions near their results, and make frequent targets easy to reach. Show useful defaults and avoid unnecessary choices. Reference: [Laws of UX](https://lawsofux.com/).
-- **State and recovery:** show action outcomes and active filters; distinguish unsaved, pending, saved, and failed states where applicable. Errors should explain recovery. Destructive actions need appropriate confirmation or undo. Reference: [NN/g usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
-- **Data and layout:** distinguish missing values from zero, show units, align comparable numbers, and keep important identifiers visible. Test long labels and overflow. Choose table, inline, panel, or dialog interactions for the task rather than imposing one pattern everywhere.
+- **Task cost:** count clicks, inputs, screen transitions, and facts the user must remember for the same task and starting point, and identify removable steps. Reference: [NN/g interaction cost](https://www.nngroup.com/articles/interaction-cost-definition/).
+- **Controls and choices:** group related controls, keep related work together, keep actions near their results with inline actions where they save steps, and make frequent targets easy to reach. Show useful defaults and avoid unnecessary choices. References: [Law of Proximity](https://lawsofux.com/law-of-proximity/), [Fitts's Law](https://lawsofux.com/fittss-law/), [Hick's Law](https://lawsofux.com/hicks-law/), [NN/g defaults](https://www.nngroup.com/articles/the-power-of-defaults/).
+- **State and recovery:** show action outcomes and active filters; distinguish unsaved, pending, saved, and failed states where applicable. Error messages should be readable and explain recovery. Destructive actions need appropriate confirmation or undo. References: [NN/g usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), [NN/g error messages](https://www.nngroup.com/articles/error-message-guidelines/).
+- **Data and layout:** distinguish missing values from zero, show units, align comparable numbers, and keep important identifiers visible. Test long labels, truncation, and overflow. Choose table, inline, panel, or dialog interactions for the task rather than imposing one pattern everywhere.
 - **Accessibility:** check keyboard access, focus, labels, contrast, and target size against the applicable [WCAG 2.2 criteria](https://www.w3.org/TR/WCAG22/). Measure numeric claims; do not infer contrast from a theme token or a screenshot. Record applicable exceptions and checks you could not perform. This review is not a full conformance audit.
-- **Language and consistency:** use the product's locale and terminology. Check meaningful button labels, readable error messages, truncation, and consistent behavior for similar controls.
+- **Language and consistency:** use the product's locale and terminology. Check meaningful button labels and consistent behavior for similar controls.
 
 Reuse probe measurements with attribution instead of repeating them, but separately verify the user task. An automated pass is not a complete browser review.
 
@@ -53,7 +53,7 @@ Return a concise summary and a table:
 
 `Severity | Screen/state | Evidence and reproduction | User impact | Suggested change | Open/fixed`
 
-Use blocker for a task that cannot be completed or a serious risk to user input; should for a material usability problem; nit for minor polish. Include task-cost counts and unverified scope separately. If using PASS/FAIL, define it as no blockers found / blockers found **within the reviewed scope**. Report INCOMPLETE when required checks could not run; do not turn unverified scope into PASS.
+Use blocker for a task that cannot be completed or a serious risk to user input; should for a material usability problem; nit for minor polish. Should and nit findings are advice for the caller and do not block PASS. Include task-cost counts and unverified scope separately. If using PASS/FAIL, define it as no blockers found / blockers found **within the reviewed scope**. Report INCOMPLETE when required checks could not run; do not turn unverified scope into PASS.
 
 ## Optional integrations
 
